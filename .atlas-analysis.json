@@ -1,0 +1,179 @@
+{
+  "projectType": "saas",
+  "projectName": "Agenta",
+  "projectDescription": "Open-source LLMOps platform for prompt management, LLM evaluation, and observability.",
+  "theme": "sequoia",
+  "primaryColor": "#f0f05d",
+  "lightColor": "#948c3c",
+  "darkColor": "#1d1c1c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/prompt-management",
+              "features/evaluation",
+              "features/observability"
+            ]
+          },
+          {
+            "group": "Playground",
+            "pages": [
+              "playground/overview",
+              "playground/configurations",
+              "playground/testing",
+              "playground/custom-providers"
+            ]
+          },
+          {
+            "group": "Evaluation",
+            "pages": [
+              "evaluation/overview",
+              "evaluation/testsets",
+              "evaluation/evaluators",
+              "evaluation/running-evaluations",
+              "evaluation/human-feedback"
+            ]
+          },
+          {
+            "group": "Observability",
+            "pages": [
+              "observability/overview",
+              "observability/tracing",
+              "observability/instrumentation",
+              "observability/cost-tracking"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/llm-providers",
+              "integrations/frameworks",
+              "integrations/opentelemetry"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/quick-start",
+              "self-hosting/deployment",
+              "self-hosting/configuration",
+              "self-hosting/security"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK Reference",
+        "groups": [
+          {
+            "group": "Python SDK",
+            "pages": [
+              "sdk/python/installation",
+              "sdk/python/configuration",
+              "sdk/python/tracing",
+              "sdk/python/evaluation",
+              "sdk/python/reference"
+            ]
+          },
+          {
+            "group": "TypeScript SDK",
+            "pages": [
+              "sdk/typescript/installation",
+              "sdk/typescript/configuration",
+              "sdk/typescript/tracing",
+              "sdk/typescript/reference"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "api/authentication",
+              "api/rate-limits",
+              "api/errors"
+            ]
+          },
+          {
+            "group": "Applications",
+            "pages": [
+              "api/applications/list",
+              "api/applications/create",
+              "api/applications/retrieve",
+              "api/applications/update",
+              "api/applications/delete"
+            ]
+          },
+          {
+            "group": "Evaluations",
+            "pages": [
+              "api/evaluations/list",
+              "api/evaluations/create",
+              "api/evaluations/retrieve",
+              "api/evaluations/results"
+            ]
+          },
+          {
+            "group": "Testsets",
+            "pages": [
+              "api/testsets/list",
+              "api/testsets/create",
+              "api/testsets/retrieve",
+              "api/testsets/update",
+              "api/testsets/delete"
+            ]
+          },
+          {
+            "group": "Traces",
+            "pages": [
+              "api/traces/list",
+              "api/traces/create",
+              "api/traces/retrieve",
+              "api/traces/query"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "LLM Playground with multi-model support",
+    "Prompt versioning and management",
+    "LLM evaluation with pre-built and custom evaluators",
+    "Production observability and tracing",
+    "Cost and performance tracking",
+    "OpenTelemetry-native tracing",
+    "Human feedback integration",
+    "Team collaboration on prompts"
+  ],
+  "publicApiSurface": [
+    "POST /api/applications/",
+    "GET /api/applications/{app_id}",
+    "POST /api/evaluations/",
+    "GET /api/evaluations/{evaluation_id}",
+    "POST /api/testsets/",
+    "GET /api/testsets/{testset_id}",
+    "POST /api/traces/",
+    "GET /api/traces/{trace_id}",
+    "agenta.init() - Python SDK initialization",
+    "agenta.tracing.start_trace() - Start trace",
+    "agenta.tracing.end_trace() - End trace",
+    "agenta.evaluation.evaluate() - Run evaluation",
+    "Agenta.init() - TypeScript SDK initialization"
+  ]
+}
